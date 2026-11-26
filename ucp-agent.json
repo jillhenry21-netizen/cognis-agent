@@ -3,11 +3,18 @@
     "version": "2026-08-25",
     "services": {},
     "capabilities": {
-      "dev.ucp.shopping.checkout": [
+      "dev.ucp.shopping.catalog.search": [
         {
           "version": "2026-08-25",
-          "spec": "https://ucp.dev/2026-08-25/specification/shopping/checkout/",
-          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
+        }
+      ],
+      "dev.ucp.shopping.catalog.lookup": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json"
         }
       ],
       "dev.ucp.shopping.cart": [
@@ -15,6 +22,45 @@
           "version": "2026-08-25",
           "spec": "https://ucp.dev/2026-08-25/specification/shopping/cart/",
           "schema": "https://ucp.dev/2026-08-25/schemas/shopping/cart.json"
+        }
+      ],
+      "dev.ucp.shopping.checkout": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/checkout/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"
+        }
+      ],
+      "dev.ucp.shopping.fulfillment": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/extensions/fulfillment/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/fulfillment.json",
+          "extends": [
+            "dev.ucp.shopping.checkout",
+            "dev.ucp.shopping.cart"
+          ]
+        }
+      ],
+      "dev.ucp.shopping.order": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/shopping/order/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/order.json"
+        }
+      ],
+      "dev.ucp.shopping.permalink": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/permalink/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/permalink.json"
+        }
+      ],
+      "dev.ucp.common.ask": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/common/ask/",
+          "schema": "https://ucp.dev/2026-08-25/schemas/common/ask.json"
         }
       ]
     },
